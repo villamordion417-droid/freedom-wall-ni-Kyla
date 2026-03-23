@@ -4,6 +4,5 @@ services:
     env: static
     branch: main
     buildCommand: npm install && npm run build
-    startCommand: npm run start
-    publishPath: build
+    publishPath: dist
     plan: free
