@@ -1,8 +1,0 @@
-services:
-  - type: web
-    name: freedom-wall
-    env: static
-    branch: main
-    buildCommand: npm install && npm run build
-    publishPath: dist
-    plan: free
